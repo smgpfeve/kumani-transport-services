@@ -1,0 +1,62 @@
+.payment-process-page {
+  padding: 2rem 0;
+  min-height: 60vh;
+}
+
+.payment-steps {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.step-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  transition: box-shadow var(--transition-normal);
+}
+
+.step-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.step-number {
+  background-color: var(--color-primary);
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.payment-security {
+  background-color: var(--color-background-alt);
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.payment-security h2 {
+  margin-top: 0;
+}
+
+.payment-security ul {
+  padding-left: 1.5rem;
+}
+
+.payment-security li {
+  margin-bottom: 0.5rem;
+}
