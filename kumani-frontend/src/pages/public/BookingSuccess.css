@@ -1,0 +1,48 @@
+.booking-success-page {
+  min-height: 100vh;
+  padding: 3rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.success-content {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.success-content h1 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.play-notify {
+  color: #298aae;
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+
+.success-content a.btn-primary {
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.success-content a.btn-primary:hover {
+  background-color: #2980be;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .success-content {
+    padding: 30px 20px;
+  }
+
+  .success-content h1 {
+    font-size: 1.5rem;
+  }
+}
