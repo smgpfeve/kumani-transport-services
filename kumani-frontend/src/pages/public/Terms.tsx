@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
-import TermsStyles from './Terms.css';
+import './Terms.css';
 
 export default function Terms() {
   return (
     <div className="terms-page">
-      <TermsStyles />
+      
       <div className="container">
         <header className="page-header">
           <h1>Terms and Conditions</h1>

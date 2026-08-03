@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom';
-import PaymentProcessStyles from './PaymentProcess.css';
+import './PaymentProcess.css';
 
 export default function PaymentProcess() {
   return (
     <div className="payment-process-page">
-      <PaymentProcessStyles />
       <div className="container">
         <header className="page-header">
           <h1>Secure Payment Process</h1>

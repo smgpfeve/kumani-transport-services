@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
-import PrivacyStyles from './Privacy.css';
+import './Privacy.css';
 
 export default function Privacy() {
   return (
     <div className="privacy-page">
-      <PrivacyStyles />
+      
       <div className="container">
         <header className="page-header">
           <h1>Privacy Policy</h1>

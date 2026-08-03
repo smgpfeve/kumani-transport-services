@@ -10,7 +10,7 @@ export default function Layout({ children }) {
       {/* Header */}
       <header className="site-header">
         <div className="container header-content">
-          <Link to="/" className: #/ className="logo-link">
+          <Link to="/" className="logo-link">
             <img src="#" alt="Kumani Septic Waste Removal" className="logo" />
           </Link>
           <nav className="desktop-nav">

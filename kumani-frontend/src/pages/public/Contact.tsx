@@ -42,9 +42,9 @@ export default function Contact() {
           <h2>Enquiry Form</h2>
           <p>Don't see what you need? Fill out our enquiry form:</p>
           <form>
-            <input type="text" name="name" placeholder="Your Name" required>
-            <input type="tel" name="phone" placeholder="Your Phone (+675)" required>
-            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Your Phone (+675)" required />
+            <input type="email" name="email" placeholder="Your Email" required />
             <textarea name="message" placeholder="Your Message"></textarea>
             <button type="submit" className="btn btn-primary btn-lg">Send Enquiry</button>
           </form>

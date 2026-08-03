@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
-import PricingStyles from './Pricing.css';
+import './Pricing.css';
 
 export default function Pricing() {
   return (
     <div className="pricing-page">
-      <PricingStyles />
+      
       <div className="container">
         <header className="page-header">
           <h1>Service Pricing</h1>
