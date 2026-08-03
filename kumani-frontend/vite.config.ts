@@ -22,7 +22,7 @@ export default defineConfig(({ mode }) => {
       },
     },
     build: {
-      outDir: 'dist',
+      outDir: '../../docs',
       sourcemap: true,
       rollupOptions: {
         output: {
